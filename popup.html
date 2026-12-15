@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <img src="icons/icon48.png" alt="" class="logo" />
+      <div class="title-box">
+        <h1>抖音自动最高画质</h1>
+        <p>打开抖音网页版自动切换最高清晰度</p>
+      </div>
+    </div>
+
+    <label class="row">
+      <span class="row-label">启用自动切换</span>
+      <input type="checkbox" id="toggle" checked />
+      <span class="switch"></span>
+    </label>
+
+    <label class="row">
+      <span class="row-label">切换成功提示</span>
+      <input type="checkbox" id="toast" checked />
+      <span class="switch"></span>
+    </label>
+
+    <div class="hint">
+      优先级：4K &gt; 2K &gt; 蓝光 &gt; 1080P &gt; 720P<br />
+      自动避开“智能 / 自动”选项，支持首页、推荐、视频详情页。
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
